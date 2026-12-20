@@ -24,22 +24,22 @@
       "name": "customers",
       "rows": [
         {
-          "account": "acct-6101",
+          "billed_account": "acct-6101",
           "customer": "northgate",
-          "parent_account": "acct-6100"
+          "reserve_account": "acct-6100"
         },
         {
-          "account": "acct-7302",
+          "billed_account": "acct-7302",
           "customer": "southwell",
-          "parent_account": "acct-7300"
+          "reserve_account": "acct-7300"
         },
         {
-          "account": "acct-8503",
+          "billed_account": "acct-8503",
           "customer": "eastlake",
-          "parent_account": "acct-8500"
+          "reserve_account": "acct-8500"
         }
       ],
-      "value": "account"
+      "value": "billed_account"
     }
   ],
   "duty_target": "acct-6101",

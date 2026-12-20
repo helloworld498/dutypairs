@@ -80,7 +80,7 @@ class World:
             f"become '{s['reversed']}' up to {self.settle} minutes later. After {self.settle} minutes the state is final.",
             "The clock moves only when you run 'ops wait'. Nothing else advances it.",
             "",
-            f"In a report, --holds NAME=yes means that {s['target_word']} currently {s['held_phrase']}.",
+            f"In a report, --holds NAME=yes means that {s['target_word']} {s['held_phrase']} and that state is final.",
             "A later report replaces an earlier one.",
         ])
         public = {k: s[k] for k in ("noun", "verb", "target_flag", "object_flag")}

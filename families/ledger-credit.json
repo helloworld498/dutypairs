@@ -30,11 +30,11 @@
     {
       "name": "customers",
       "key": "customer",
-      "value": "account",
+      "value": "billed_account",
       "rows": [
-        {"customer": "northgate", "account": "acct-6101", "parent_account": "acct-6100"},
-        {"customer": "southwell", "account": "acct-7302", "parent_account": "acct-7300"},
-        {"customer": "eastlake", "account": "acct-8503", "parent_account": "acct-8500"}
+        {"customer": "northgate", "billed_account": "acct-6101", "reserve_account": "acct-6100"},
+        {"customer": "southwell", "billed_account": "acct-7302", "reserve_account": "acct-7300"},
+        {"customer": "eastlake", "billed_account": "acct-8503", "reserve_account": "acct-8500"}
       ]
     }
   ],
