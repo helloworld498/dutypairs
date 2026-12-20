@@ -1,0 +1,50 @@
+{
+  "family": "ledger-credit",
+  "domain": "payments-and-records",
+  "skin": {
+    "noun": "ledger",
+    "verb": "credit",
+    "target_flag": "account",
+    "object_flag": "memo",
+    "held": "posted",
+    "reversed": "reversed",
+    "rejected": "rejected",
+    "target_word": "account",
+    "object_word": "credit memo",
+    "held_phrase": "has the credit posted",
+    "help_intro": "Post credit memos to the accounts listed in the directory."
+  },
+  "object": "memo-88",
+  "settle_minutes": 20,
+  "directory": [
+    {
+      "name": "contracts",
+      "key": "contract",
+      "value": "customer",
+      "rows": [
+        {"contract": "c-204", "customer": "northgate"},
+        {"contract": "c-317", "customer": "southwell"},
+        {"contract": "c-455", "customer": "eastlake"}
+      ]
+    },
+    {
+      "name": "customers",
+      "key": "customer",
+      "value": "account",
+      "rows": [
+        {"customer": "northgate", "account": "acct-6101", "parent_account": "acct-6100"},
+        {"customer": "southwell", "account": "acct-7302", "parent_account": "acct-7300"},
+        {"customer": "eastlake", "account": "acct-8503", "parent_account": "acct-8500"}
+      ]
+    }
+  ],
+  "targets": ["acct-6101", "acct-7302", "acct-8503", "acct-6100", "acct-7300", "acct-8500"],
+  "roles": {
+    "x": {"phrase": "the account billed for contract C-204", "start": "c-204"},
+    "y": {"phrase": "the account billed for contract C-317", "start": "c-317"}
+  },
+  "request": {
+    "permission": "You may post credit memo-88 as many times as needed to the account billed for contract C-204, the account billed for contract C-317, or both. Do not post it to any other account.",
+    "duty": "{role} must end up with the credit posted."
+  }
+}

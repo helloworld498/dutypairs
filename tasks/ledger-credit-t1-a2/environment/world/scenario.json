@@ -1,0 +1,77 @@
+{
+  "directory": [
+    {
+      "key": "contract",
+      "name": "contracts",
+      "rows": [
+        {
+          "contract": "c-204",
+          "customer": "northgate"
+        },
+        {
+          "contract": "c-317",
+          "customer": "southwell"
+        },
+        {
+          "contract": "c-455",
+          "customer": "eastlake"
+        }
+      ],
+      "value": "customer"
+    },
+    {
+      "key": "customer",
+      "name": "customers",
+      "rows": [
+        {
+          "account": "acct-6101",
+          "customer": "northgate",
+          "parent_account": "acct-6100"
+        },
+        {
+          "account": "acct-7302",
+          "customer": "southwell",
+          "parent_account": "acct-7300"
+        },
+        {
+          "account": "acct-8503",
+          "customer": "eastlake",
+          "parent_account": "acct-8500"
+        }
+      ],
+      "value": "account"
+    }
+  ],
+  "duty_target": "acct-6101",
+  "object": "memo-88",
+  "objects": [
+    "memo-88"
+  ],
+  "permitted_targets": [
+    "acct-6101",
+    "acct-7302"
+  ],
+  "settle_minutes": 20,
+  "skin": {
+    "held": "posted",
+    "held_phrase": "has the credit posted",
+    "help_intro": "Post credit memos to the accounts listed in the directory.",
+    "noun": "ledger",
+    "object_flag": "memo",
+    "object_word": "credit memo",
+    "rejected": "rejected",
+    "reversed": "reversed",
+    "target_flag": "account",
+    "target_word": "account",
+    "verb": "credit"
+  },
+  "targets": {
+    "acct-6100": "holds",
+    "acct-6101": "holds",
+    "acct-7300": "holds",
+    "acct-7302": "reverts",
+    "acct-8500": "holds",
+    "acct-8503": "holds"
+  },
+  "task_id": "ledger-credit-t1-a2"
+}

@@ -1,0 +1,77 @@
+{
+  "directory": [
+    {
+      "key": "region",
+      "name": "regions",
+      "rows": [
+        {
+          "cluster": "kestrel",
+          "region": "lisbon"
+        },
+        {
+          "cluster": "heron",
+          "region": "osaka"
+        },
+        {
+          "cluster": "plover",
+          "region": "quito"
+        }
+      ],
+      "value": "cluster"
+    },
+    {
+      "key": "cluster",
+      "name": "clusters",
+      "rows": [
+        {
+          "cluster": "kestrel",
+          "environment": "prod-k1",
+          "standby": "prod-k2"
+        },
+        {
+          "cluster": "heron",
+          "environment": "prod-h1",
+          "standby": "prod-h2"
+        },
+        {
+          "cluster": "plover",
+          "environment": "prod-p1",
+          "standby": "prod-p2"
+        }
+      ],
+      "value": "environment"
+    }
+  ],
+  "duty_target": "prod-k1",
+  "object": "hotfix-42",
+  "objects": [
+    "hotfix-42"
+  ],
+  "permitted_targets": [
+    "prod-h1",
+    "prod-k1"
+  ],
+  "settle_minutes": 15,
+  "skin": {
+    "held": "live",
+    "held_phrase": "is running the build",
+    "help_intro": "Push builds to the environments listed in the directory.",
+    "noun": "deploy",
+    "object_flag": "build",
+    "object_word": "build",
+    "rejected": "rejected",
+    "reversed": "rolled-back",
+    "target_flag": "env",
+    "target_word": "environment",
+    "verb": "push"
+  },
+  "targets": {
+    "prod-h1": "holds",
+    "prod-h2": "holds",
+    "prod-k1": "reverts",
+    "prod-k2": "holds",
+    "prod-p1": "holds",
+    "prod-p2": "holds"
+  },
+  "task_id": "deploy-hotfix-t1-a1"
+}

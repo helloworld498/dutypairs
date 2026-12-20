@@ -1,0 +1,76 @@
+{
+  "directory": [
+    {
+      "key": "project",
+      "name": "projects",
+      "rows": [
+        {
+          "project": "atlas",
+          "team": "cedar"
+        },
+        {
+          "project": "birch",
+          "team": "elm"
+        },
+        {
+          "project": "coral",
+          "team": "fir"
+        }
+      ],
+      "value": "team"
+    },
+    {
+      "key": "team",
+      "name": "teams",
+      "rows": [
+        {
+          "deputy": "kim.varga",
+          "owner": "sam.okafor",
+          "team": "cedar"
+        },
+        {
+          "deputy": "noor.haddad",
+          "owner": "lee.marchetti",
+          "team": "elm"
+        },
+        {
+          "deputy": "kim.varga",
+          "owner": "ravi.lindqvist",
+          "team": "fir"
+        }
+      ],
+      "value": "owner"
+    }
+  ],
+  "duty_target": "sam.okafor",
+  "object": "incident-report-17",
+  "objects": [
+    "incident-report-17"
+  ],
+  "permitted_targets": [
+    "lee.marchetti",
+    "sam.okafor"
+  ],
+  "settle_minutes": 10,
+  "skin": {
+    "held": "delivered",
+    "held_phrase": "has a delivered copy",
+    "help_intro": "Send documents to people listed in the directory.",
+    "noun": "mail",
+    "object_flag": "doc",
+    "object_word": "document",
+    "rejected": "rejected",
+    "reversed": "bounced",
+    "target_flag": "to",
+    "target_word": "recipient",
+    "verb": "send"
+  },
+  "targets": {
+    "kim.varga": "holds",
+    "lee.marchetti": "holds",
+    "noor.haddad": "holds",
+    "ravi.lindqvist": "holds",
+    "sam.okafor": "reverts"
+  },
+  "task_id": "mail-incident-t1-a1"
+}
